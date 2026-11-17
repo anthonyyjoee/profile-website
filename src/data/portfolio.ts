@@ -223,8 +223,8 @@ export const personalData: PortfolioData = {
     locationStatus: "[SOFTWARE DEVELOPER]",
     lead: "Instead of wondering what I can do, just tell me what you need built. I take ownership of projects end-to-end, delivering software with sharp technical execution and refined product taste.",
     paragraphs: [
-      "I focus on complete, end-to-end delivery. You don't have to micromanage the process or worry about how the pieces connect—give me the goal, and I'll architect the solution, make sound technical trade-offs, and carry it through to a dependable, production-ready release.",
-      "Great software requires more than clean code; it demands genuine taste. I care deeply about user experience, visual hierarchy, and the subtle interactions that make an interface feel alive and effortless. Combined with clear, proactive communication, I ensure you always know where things stand and can trust the final outcome to perform at the highest level.",
+      "I focus on complete, end-to-end delivery. You don't have to micromanage the process or worry about how everything connects. Just tell me what you need built, and I'll handle the architecture, make sensible technical trade-offs, and carry it through to a dependable, production-ready release.",
+      "Building great software requires more than clean code. It demands genuine product taste. I care deeply about the user experience, visual hierarchy, and the small interactions that make an interface feel alive and effortless. Paired with clear and proactive communication, you'll always know where things stand and can trust the outcome to perform.",
     ],
     motto: "Instead of asking what I can do, just tell me what you need built.",
     mottoAuthor: "ANTHONY • SOFTWARE DEVELOPER",
