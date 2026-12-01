@@ -274,7 +274,7 @@ export const personalData: PortfolioData = {
       id: "ajerly-car-rental",
       title: "Ajerly",
       role: "Mobile & Frontend Developer",
-      period: "Client Project • Saudi Arabia",
+      period: "Company Client Project • Saudi Arabia",
       accentColor: "#8ddd8d",
       description:
         "A car rental marketplace in Saudi Arabia. I contributed to designing the core application architecture and built the user-facing platforms from scratch across an operations admin panel, a fleet vendor portal, and a customer mobile app.",
@@ -292,7 +292,7 @@ export const personalData: PortfolioData = {
       id: "jasmine-trades",
       title: "Jasmine Trades",
       role: "Frontend & Mobile Developer",
-      period: "Client Project • Global B2B",
+      period: "Company Client Project • Global B2B",
       accentColor: "#6066ee",
       description:
         "A B2B commodity trading platform connecting suppliers, buyers, and traders. Built with Vue and wrapped with Capacitor to deliver both a responsive web portal and publishable mobile apps.",
